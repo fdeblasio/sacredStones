@@ -9020,9 +9020,9 @@ them stronger.[A][X]
 ## MSG_928
 You've received a rapier from Seth.[.][A][LF]
 All weapons have a [.][ToggleRed]durability[ToggleRed] rating.[LF]
-The rapier's durability is 40.[A][LF]
+The rapier's durability is 50.[A][LF]
 Once the rapier has been used[.][LF]
-40 times, it will break.[A][LF]
+50 times, it will break.[A][LF]
 Pay close attention to how many uses[LF]
 your weapons have remaining.[A][X]
 

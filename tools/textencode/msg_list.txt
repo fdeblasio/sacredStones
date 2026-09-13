@@ -1,54 +1,54 @@
 ### Text Control Codes ###
 
-# New line 
+# New line
 [NL] = 1
 
-# Two new lines 
+# Two new lines
 [NL2] = 2
 
-# Blue arrow (push A to continue) 
+# Blue arrow (push A to continue)
 [A] = 3
 
-# Short pause in speech 
+# Short pause in speech
 [....] = 4
 
-# Longer pause in speech (alltext uses this one) 
+# Longer pause in speech (alltext uses this one)
 [.....] = 5
 
-# Longer pause in speech 
+# Longer pause in speech
 [......] = 6
 
-# Long pause in speech 
+# Long pause in speech
 [.......] = 7
 
-# Open speech bubble 
+# Open speech bubble
 [OpenFarLeft] = 8
 
-# Open speech bubble 
+# Open speech bubble
 [OpenMidLeft] = 9
 
-# Open speech bubble 
+# Open speech bubble
 [OpenLeft] = 10
 
-# Open speech bubble 
+# Open speech bubble
 [OpenRight] = 11
 
-# Open speech bubble 
+# Open speech bubble
 [OpenMidRight] = 12
 
-# Open speech bubble 
+# Open speech bubble
 [OpenFarRight] = 13
 
-# Open speech bubble 
+# Open speech bubble
 [OpenFarFarLeft] = 14
 
-# Open speech bubble 
+# Open speech bubble
 [OpenFarFarRight] = 15
 
 # Loads a portrait with the byte that follows
 [LoadFace] = 16
 
-# Clear current speaker's face 
+# Clear current speaker's face
 [ClearFace] = 17
 
 # (FE 6 only!) Sets text speed to display normally
@@ -57,37 +57,37 @@
 # (FE 6 only!) Sets text speed to display quickly
 # [FastPrint] = 19
 
-# Close speech bubble quickly 
+# Close speech bubble quickly
 [CloseSpeechFast] = 20
 
-# Close speech bubble slowly 
+# Close speech bubble slowly
 [CloseSpeechSlow] = 21
 
-# Makes characters move their mouth or stop 
+# Makes characters move their mouth or stop
 [ToggleMouthMove] = 22
 
-# Makes characters use their smiling frames or cease 
+# Makes characters use their smiling frames or cease
 [ToggleSmile] = 23
 
-# Gives a yes/no prompt (starts on yes) 
+# Gives a yes/no prompt (starts on yes)
 [Yes] = 24
 
-# Gives a yes/no prompt (starts on no) 
+# Gives a yes/no prompt (starts on no)
 [No] = 25
 
-# Gives buy/sell prompt (glitches if no shop?) 
+# Gives buy/sell prompt (glitches if no shop?)
 [BuySell] = 26
 
-# Gives a prompt about whether the player would like to continue with using the shop (FE 8 only!)	
+# Gives a prompt about whether the player would like to continue with using the shop (FE 8 only!)
 [ShopContinue] = 27
 
-# Sends selected character to back of display 
+# Sends selected character to back of display
 [SendToBack] = 28
 
 # (FE 8 only!) Play text faster for the open speech bubble
 [FastPrint] = 29
 
-# Short pause - text printing SFX still play 
+# Short pause - text printing SFX still play
 [.] = 31
 
 # Dashed line? Not sure about this one
@@ -96,76 +96,76 @@
 
 ### Face Movement Codes ###
 
-# Load face at overworld map 
+# Load face at overworld map
 [LoadOverworldFaces] = 0x80, 0x04
 
-# Print monetary amount 
+# Print monetary amount
 [G] = 0x80, 0x05
 
-# Move to far left 
+# Move to far left
 [MoveFarLeft] = 0x80, 0x0A
 
-# Move to mid left 
+# Move to mid left
 [MoveMidLeft] = 0x80, 0x0B
 
-# Move to left 
+# Move to left
 [MoveLeft] = 0x80, 0x0C
 
-# Move to right 
+# Move to right
 [MoveRight] = 0x80, 0x0D
 
-# Move to mid right 
+# Move to mid right
 [MoveMidRight] = 0x80, 0x0E
 
-# Move to far right 
+# Move to far right
 [MoveFarRight] = 0x80, 0x0F
 
-# Move to off screen left 
+# Move to off screen left
 [MoveFarFarLeft] = 0x80, 0x10
 
-# Move to off screen right 
+# Move to off screen right
 [MoveFarFarRight] = 0x80, 0x11
 
-# Enables blinking 
+# Enables blinking
 [EnableBlinking] = 0x80, 0x16
 
 # Unknown
 [Unknown8017] = 0x80, 0x17
 
-# Delays blinking for a fixed amount of time after the line fills 
+# Delays blinking for a fixed amount of time after the line fills
 [DelayBlinking] = 0x80, 0x18
 
-# Pauses blinking for a short time; calling repeatedly doesn't seem to queue pauses properly 
+# Pauses blinking for a short time; calling repeatedly doesn't seem to queue pauses properly
 [PauseBlinking] = 0x80, 0x19
 
-# Disables blinking 
+# Disables blinking
 [DisableBlinking] = 0x80, 0x1B
 
-# Open eyes (if closed or half) 
+# Open eyes (if closed or half)
 [OpenEyes] = 0x80, 0x1C
 
-# Close eyes 
+# Close eyes
 [CloseEyes] = 0x80, 0x1D
 
-# Close eyes halfway 
+# Close eyes halfway
 [HalfCloseEyes] = 0x80, 0x1E
 
-# Wink (character's outside eye) 
+# Wink (character's outside eye)
 [Wink] = 0x80, 0x1F
 
-# Say Tactician's name 
+# Say Tactician's name
 [Tact] = 0x80, 0x20
 
-# Change text red (if used again, changes text back to black) 
+# Change text red (if used again, changes text back to black)
 [ToggleRed] = 0x80, 0x21
 
-# Display name of item that has been loaded 
+# Display name of item that has been loaded
 [Item] = 0x80, 0x22
 
-# Sets name of speaker with text that appears after until next line break (used for dialogs that appear over CGs) 
+# Sets name of speaker with text that appears after until next line break (used for dialogs that appear over CGs)
 [SetName] = 0x80, 0x23
 
-# Toggles whether to invert the colors of the dialog box for that creepy ghost voice effect 
+# Toggles whether to invert the colors of the dialog box for that creepy ghost voice effect
 [ToggleColorInvert] = 0x80, 0x25
 
 
@@ -2527,7 +2527,7 @@ MSG_0924 {The cursor is now on Eirika.[NL]Press the [ToggleRed]A Button[ToggleRe
 MSG_0925 {Move next to the enemy[NL]and press the [ToggleRed]A Button[ToggleRed].[.][A]}
 MSG_0926 {The [ToggleRed]combat information[NL]window[ToggleRed] is open again.[.][A][NL]Do you see [.][ToggleRed]Hit[.][ToggleRed] displayed[NL]below [ToggleRed]HP[ToggleRed] and [.][ToggleRed]Mt[ToggleRed]?[.][A][NL][ToggleRed]Hit[.][ToggleRed] is the likelihood that[.][NL]you will land your blow.[A][NL]Eirika's [.][ToggleRed]Hit[.][ToggleRed] is 94, so she[NL]has a 94 percent chance[.][NL]of hitting the enemy.[.][A][NL][ToggleRed]Crit[ToggleRed], short for Critical, also[NL]appears in this window.[.][A][NL]This is the chance an attack[NL]will be a lethal strike.[A][NL]Eirika's [.][ToggleRed]Crit[ToggleRed] is 14, so she[NL]has a 14 percent chance of[NL]landing a killing blow.[.][A][NL]Critical attacks do [ToggleRed]3 times[.][ToggleRed][NL]the damage of a normal[NL]attack.[.][A][NL]Press the [ToggleRed]A Button[ToggleRed] to[.][NL]attack the enemy leader.[A]}
 MSG_0927 {Eirika gained over [.][ToggleRed]100[.][NL]experience points[.][ToggleRed] and[NL]has [ToggleRed]leveled up[ToggleRed].[.][A][NL]Gaining levels increases [.][NL]unit abilities and makes [.][NL]them stronger.[A]}
-MSG_0928 {You've received a rapier from Seth.[.][A][NL]All weapons have a [.][ToggleRed]durability[ToggleRed] rating.[NL]The rapier's durability is 40.[A][NL]Once the rapier has been used[.][NL]40 times, it will break.[A][NL]Pay close attention to how many uses[NL]your weapons have remaining.[A]}
+MSG_0928 {You've received a rapier from Seth.[.][A][NL]All weapons have a [.][ToggleRed]durability[ToggleRed] rating.[NL]The rapier's durability is 50.[A][NL]Once the rapier has been used[.][NL]50 times, it will break.[A][NL]Pay close attention to how many uses[NL]your weapons have remaining.[A]}
 MSG_0929 {[OpenMidLeft][LoadFace][106][NL][OpenMidRight][LoadFace][44][NL][OpenMidLeft]Princess Tana! Grado's[NL]forces are approaching![.][A][OpenMidRight]What? So soon?[NL]Ah, we've had no time![A][OpenMidLeft]Milady, we lack the arms to defend this[.][NL]place. You must return to Castle Frelia.[A][OpenMidRight]I can't! Not yet. We haven't found[NL]Eirika and her companions yet.[A][NL]Eirika is my friend, and she needs[NL]my help. I won't abandon her.[.][A][NL]Oh, I know! Go and ask Father[.][ToggleMouthMove]--[ToggleMouthMove][NL]I mean King Hayden for more troops.[.][A][OpenMidLeft]Yes, Your Highness![.][A][OpenMidLeft][ClearFace][OpenMidRight]Eirika, please be safe.[.][A][CloseSpeechSlow]}
 MSG_092A {[OpenMidLeft][LoadFace][107][NL][OpenMidRight][LoadFace][49][NL][OpenMidLeft]Commander Breguet, the enemy appears to[.][NL]be fortifying its position in the castle.[.][A][OpenMidRight]Hmph.[.][A][NL]They're tenacious, but they have[NL]no hope of stopping our advance.[A][OpenMidLeft]What are your orders, sir?[A][OpenMidRight]Ha! Orders? You just stand here and[.][NL]watch. I'll crush them myself![A][OpenMidLeft]As you command, sir.[A][CloseSpeechSlow]}
 MSG_092B {[OpenMidLeft][LoadFace][49][NL][OpenMidLeft]Ha! That's what happens[.][NL]when you face my lance![.][A]}
